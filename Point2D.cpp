@@ -7,7 +7,7 @@ Point2D::Point2D(double x, double y){
 	this->y = y;
 }
 double Point2D::distance(const Point2D &a, const Point2D &b){
-	return std::sqrt(pow(a.x - b.x, 2) + pow(a.x - b.x, 2));
+	return std::sqrt(pow(a.x - b.x, 2) + pow(a.y - b.y, 2));
 }
 
 bool Point2D::operator==(const Point2D &other){
